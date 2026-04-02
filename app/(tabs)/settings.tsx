@@ -6,7 +6,11 @@ const SafeAreaView = styled(RNSafeAreaView);
 
 const Settings = () => {
   return (
-    <SafeAreaView className="flex-1 bg-background" style={{ padding: 20 }}>
+    <SafeAreaView
+      className="flex-1 bg-background"
+      edges={["top", "left", "right"]}
+      style={{ padding: 20 }}
+    >
       <Text>Settings</Text>
     </SafeAreaView>
   );

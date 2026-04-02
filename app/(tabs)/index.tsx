@@ -7,7 +7,11 @@ const SafeAreaView = styled(RNSafeAreaView);
 
 export default function HomeScreen() {
   return (
-    <SafeAreaView className="flex-1 bg-background" style={{ padding: 20 }}>
+    <SafeAreaView
+      className="flex-1 bg-background"
+      edges={["top", "left", "right"]}
+      style={{ padding: 20 }}
+    >
       <Text className="text-primary">Home</Text>
 
       <Link href="/onboarding">Onboarding</Link>
