@@ -12,15 +12,24 @@ export default function HomeScreen() {
       edges={["top", "left", "right"]}
       style={{ padding: 20 }}
     >
-      <Text className="text-primary">Home</Text>
+      <Text className="text-primary text-5xl font-sans-extrabold">Home</Text>
 
-      <Link href="/onboarding">Onboarding</Link>
-      <Link href="/(auth)/sign-in">Sign In</Link>
-      <Link href="/(auth)/sign-up">Sign Up</Link>
+      <Link href="/onboarding" className="font-sans-bold">
+        Onboarding
+      </Link>
+      <Link href="/(auth)/sign-in" className="font-sans-bold">
+        Sign In
+      </Link>
+      <Link href="/(auth)/sign-up" className="font-sans-bold">
+        Sign Up
+      </Link>
 
-      <Link href="/subscriptions/spotify">Spotify</Link>
+      <Link href="/subscriptions/spotify" className="font-sans-bold">
+        Spotify
+      </Link>
       <Link
         href={{ pathname: "/subscriptions/[id]", params: { id: "claude" } }}
+        className="font-sans-bold"
       >
         Claude Max
       </Link>
