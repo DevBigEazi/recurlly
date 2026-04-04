@@ -58,7 +58,7 @@ export default function HomeScreen() {
                 <Text className="text-4xl font-sans-extrabold text-white">
                   {formatCurrency(HOME_BALANCE.amount)}
                 </Text>
-                <Text className="ext-xl font-sans-medium text-white">
+                <Text className="text-xl font-sans-medium text-white">
                   {dayjs(HOME_BALANCE.nextRenewalDate).format("DD/MM")}
                 </Text>
               </View>

@@ -5,6 +5,8 @@ import { useEffect } from "react";
 import { StatusBar } from "react-native";
 import "react-native-reanimated";
 
+SplashScreen.preventAutoHideAsync();
+
 export default function RootLayout() {
   const [fontloaded] = useFonts({
     "sans-regular": require("../assets/fonts/PlusJakartaSans-Regular.ttf"),
